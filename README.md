@@ -1,5 +1,10 @@
 # ESP — ESP32 Arduino Sketch Collection
 
+<div align="center">
+  <img src="assets/icon.png" alt="ESP Icon" width="128">
+</div>
+
+
 > A personal collection of standalone ESP32 sketches (Arduino IDE) covering WiFi, BLE, OLED displays, sensors, MQTT, QR scanning, and embedded web dashboards — experiment folder, not a single product.
 
 Each subfolder is an independent sketch targeting the ESP32 (ESP-IDF/Arduino core). There is no shared build system: open any folder in the Arduino IDE (board: ESP32) and flash it. Sketches are a mix of completed demos and works-in-progress, with French and English comments.
